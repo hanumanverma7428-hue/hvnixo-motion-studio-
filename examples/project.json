@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "name": "sample-history-documentary",
+  "settings": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "background": "black"
+  },
+  "clips": [
+    {
+      "source": "media/ancient-map.jpg",
+      "duration": 8,
+      "effects": [
+        "vintage",
+        "film_grain"
+      ],
+      "animation": {
+        "type": "zoom_in"
+      }
+    },
+    {
+      "source": "media/ruins.mp4",
+      "start": 0,
+      "duration": 10,
+      "effects": [
+        "documentary"
+      ],
+      "transition": {
+        "type": "fade",
+        "duration": 1
+      }
+    }
+  ],
+  "audio": [
+    {
+      "source": "media/narration.wav",
+      "start": 0,
+      "volume": 1
+    },
+    {
+      "source": "media/music.mp3",
+      "start": 0,
+      "volume": 0.18
+    }
+  ],
+  "captions": "captions.srt",
+  "output": {
+    "filename": "exports/history-video.mp4"
+  }
+}
