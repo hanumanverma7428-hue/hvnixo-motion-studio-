@@ -1,0 +1,13 @@
+{
+  "id": "historical_documentary",
+  "description": "Restrained documentary look for history explainers",
+  "style": {
+    "category": "history",
+    "aspect_ratio": "16:9",
+    "tone": "documentary"
+  },
+  "effects": [
+    "documentary",
+    "film_grain"
+  ]
+}
