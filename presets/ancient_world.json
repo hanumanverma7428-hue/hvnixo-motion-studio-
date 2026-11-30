@@ -1,0 +1,13 @@
+{
+  "id": "ancient_world",
+  "description": "Warm aged-film treatment for ancient civilization stories",
+  "style": {
+    "category": "ancient_history",
+    "tone": "warm_archival"
+  },
+  "effects": [
+    "vintage",
+    "warm",
+    "film_grain"
+  ]
+}
