@@ -1,0 +1,13 @@
+{
+  "id": "world_war",
+  "description": "Monochrome archival documentary treatment",
+  "style": {
+    "category": "military_history",
+    "tone": "archival"
+  },
+  "effects": [
+    "black_white",
+    "documentary",
+    "film_grain"
+  ]
+}
