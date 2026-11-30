@@ -1,0 +1,12 @@
+{
+  "id": "cinematic",
+  "description": "High contrast cinematic grade",
+  "style": {
+    "category": "general",
+    "tone": "cinematic"
+  },
+  "effects": [
+    "cinematic",
+    "sharpen"
+  ]
+}
