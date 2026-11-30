@@ -1,0 +1,13 @@
+{
+  "id": "historical_biography",
+  "description": "Human-focused cinematic look for sourced historical biographies",
+  "style": {
+    "category": "historical_biography",
+    "tone": "warm_cinematic"
+  },
+  "effects": [
+    "cinematic",
+    "warm",
+    "soft"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "battlefield",
+  "description": "Monochrome archival style for carefully sourced battle histories",
+  "style": {
+    "category": "military_history",
+    "tone": "archival_monochrome"
+  },
+  "effects": [
+    "black_white",
+    "documentary",
+    "film_grain",
+    "vignette"
+  ]
+}

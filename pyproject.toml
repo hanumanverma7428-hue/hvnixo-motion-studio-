@@ -8,6 +8,11 @@ description = "Agent-first FFmpeg video editing engine"
 readme = "README_AGENT.md"
 requires-python = ">=3.10"
 dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=8.0"]
+documentary = ["Pillow>=10.2", "edge-tts>=6.1"]
+
 [project.scripts]
 hvnixo = "hvnixo.cli:main"
 [tool.setuptools.packages.find]

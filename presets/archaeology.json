@@ -1,0 +1,13 @@
+{
+  "id": "archaeology",
+  "description": "Earthy, restrained treatment for excavation and artifact stories",
+  "style": {
+    "category": "archaeology",
+    "tone": "earthy_documentary"
+  },
+  "effects": [
+    "documentary",
+    "warm",
+    "film_grain"
+  ]
+}
