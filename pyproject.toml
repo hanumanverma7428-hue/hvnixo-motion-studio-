@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "hvnixo-motion-studio"
+version = "0.1.0"
+description = "Agent-first FFmpeg video editing engine"
+readme = "README_AGENT.md"
+requires-python = ">=3.10"
+dependencies = []
+[project.scripts]
+hvnixo = "hvnixo.cli:main"
+[tool.setuptools.packages.find]
+include = ["hvnixo*"]
